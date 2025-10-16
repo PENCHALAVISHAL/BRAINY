@@ -1,0 +1,16 @@
+project_id = "nmmwteprpmkgxlkuvnwi"
+
+[functions.generate-questions]
+verify_jwt = false
+
+[functions.summarize-text]
+verify_jwt = false
+
+[functions.answer-question]
+verify_jwt = false
+
+[functions.generate-study-plan]
+verify_jwt = false
+
+[functions.chat-assistant]
+verify_jwt = false
